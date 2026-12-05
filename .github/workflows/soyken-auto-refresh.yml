@@ -9,15 +9,18 @@ permissions:
   contents: read
 
 jobs:
-  cloud-test:
+  auto-refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
 
     steps:
-      - name: Bulut sistemi testi
-        run: |
-          echo "SOYKEN AUTO REFRESH 1.0"
-          echo "Bulut sistemi aktif"
-          date -u
-          python3 --version
-          echo "Test tamamlandi"
+      - name: GitHub dosyalarini al
+        uses: actions/checkout@v4
+
+      - name: Python ortamini hazirla
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Soyken M3U motorunu calistir
+        run: python scripts/auto_refresh.py
