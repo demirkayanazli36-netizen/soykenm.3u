@@ -1,0 +1,23 @@
+name: Soyken Auto Refresh
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 */3 * * *'
+
+permissions:
+  contents: read
+
+jobs:
+  cloud-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Bulut sistemi testi
+        run: |
+          echo "SOYKEN AUTO REFRESH 1.0"
+          echo "Bulut sistemi aktif"
+          date -u
+          python3 --version
+          echo "Test tamamlandi"
