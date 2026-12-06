@@ -1,0 +1,122 @@
+name: SOYKEN AUTO REFRESH 2.0 (Dry-Run)
+
+# İlk sürüm KESİNLİKLE salt-okunur (contents: read) ve --dry-run modunda çalışır.
+# Gerçek GitHub dosyalarına (VİP.m3u vb.) hiçbir yazma veya commit işlemi yapılmaz.
+permissions:
+  contents: read
+
+on:
+  pull_request:
+    branches: [main]
+  schedule:
+    # Her 3 saatte bir (UTC 00:00, 03:00, 06:00, 09:00, 12:00, 15:00, 18:00, 21:00)
+    - cron: "0 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      playlist_path:
+        description: "Denenecek M3U dosya yolu (yalnızca salt-okunur dry-run)"
+        required: false
+        default: "soyken-cloud-engine/tests/fixtures/sample_series.m3u"
+      use_browser:
+        description: "page_sniff kaynakları için Playwright Chromium etkinleştirilsin mi?"
+        required: false
+        type: boolean
+        default: false
+
+# Eşzamanlı çalışma kilidi: aynı anda iki refresh görevi çakışmaz
+concurrency:
+  group: soyken-auto-refresh-dryrun
+  cancel-in-progress: false
+
+jobs:
+  dry-run-refresh:
+    name: M3U Bulucu Cloud Engine (Dry-Run & Test)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Depoyu salt-okunur olarak al
+        uses: actions/checkout@v4
+
+      - name: Python 3.12 kurulumu
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: "soyken-cloud-engine/requirements.txt"
+
+      - name: Python bağımlılıklarını yükle
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r soyken-cloud-engine/requirements.txt
+
+      - name: Playwright Chromium kurulumu
+        run: |
+          python -m playwright install --with-deps chromium
+
+      - name: Birim ve entegrasyon testlerini çalıştır
+        working-directory: soyken-cloud-engine
+        run: |
+          pytest -v tests/
+
+      - name: SOYKEN AUTO REFRESH (Zorunlu Dry-Run Modu)
+        id: refresh
+        continue-on-error: true
+        working-directory: soyken-cloud-engine
+        env:
+          TARGET_PLAYLIST: ${{ inputs.playlist_path || 'soyken-cloud-engine/tests/fixtures/sample_series.m3u' }}
+          USE_BROWSER: ${{ inputs.use_browser || 'false' }}
+        run: |
+          set -euo pipefail
+          PLAYLIST_FULL="${GITHUB_WORKSPACE}/${TARGET_PLAYLIST}"
+          if [ ! -f "${PLAYLIST_FULL}" ]; then
+            echo "::error::Belirtilen M3U dosyası bulunamadı: ${TARGET_PLAYLIST}"
+            exit 1
+          fi
+
+          BROWSER_FLAG=""
+          if [ "${USE_BROWSER}" = "true" ]; then
+            BROWSER_FLAG="--use-browser"
+          fi
+
+          # --apply bayrağı kesinlikle geçilmez; ilk sürüm salt-okunur --dry-run modundadır.
+          python auto_refresh.py \
+            --playlist "${PLAYLIST_FULL}" \
+            --sources "${GITHUB_WORKSPACE}/soyken-cloud-engine/sources.json" \
+            --base-dir "${GITHUB_WORKSPACE}" \
+            --dry-run \
+            --backup-dir "${GITHUB_WORKSPACE}/soyken-artifacts/backups" \
+            --report-dir "${GITHUB_WORKSPACE}/soyken-artifacts/reports" \
+            ${BROWSER_FLAG}
+
+      - name: Değişiklik özetini GitHub Job Summary alanına yaz
+        if: always()
+        run: |
+          if [ -f "${GITHUB_WORKSPACE}/soyken-artifacts/reports/change-report.md" ]; then
+            cat "${GITHUB_WORKSPACE}/soyken-artifacts/reports/change-report.md" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "## SOYKEN AUTO REFRESH 2.0" >> "$GITHUB_STEP_SUMMARY"
+            echo "Rapor dosyası üretilemedi; lütfen adım günlüklerini inceleyin." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Yedek snapshot ve değişiklik raporunu Artifact olarak sakla
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: soyken-dryrun-report-${{ github.run_number }}
+          path: |
+            soyken-artifacts/backups/
+            soyken-artifacts/reports/
+          retention-days: 14
+          if-no-files-found: warn
+
+      - name: Ana dosyanın değişmediğini doğrula (Dry-Run Garantisi)
+        run: |
+          git diff --exit-code
+          echo "Doğrulandı: Depodaki hiçbir dosya değiştirilmedi."
+
+      - name: Çalıştırma durumunu bildir
+        if: steps.refresh.outcome != 'success'
+        run: |
+          echo "::error::SOYKEN AUTO REFRESH dry-run adımı hata ile sonuçlandı."
+          exit 1
