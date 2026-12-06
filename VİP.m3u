@@ -16,7 +16,7 @@ https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u
 #EXTINF:-1 tvg-id="ASTV.tr@SD" tvg-logo="https://asset.artidijitalmedya.com/image/188x188/channels/v1/logo_13.png" group-title="TV - Yerel Kanallar",AS TV
 https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
 #EXTINF:-1 tvg-id="ATV.tr@SD" tvg-logo="https://i.imgur.com/HyVUwFC.png" group-title="TV - Ulusal Kanallar",ATV
-https://trkvz.daioncdn.net/atv/atv.m3u8?ce=3&app=d5eb593f-39d9-4b01-9cfd-4748e8332cf0&st=o3s5hAlUr_Y9D0jl5ZQ29Q&e=1796446449&ppid=72bcc4f24d3755386a00a547a208d110&dfp_paln=AQzzBGQETZBAvkv8Es1-zNwY8LUoTOY0l_YIWEJXdbCvbPPvkARSBdy6ivFjFrluopVpYIA2ljb_mzbyc7wCydE5nJTlmHJunrGzpx0lXt9jtZApHG4ux_YPiNMpgwdr6MIuSacjJ0ryHq_qV4hSm2oFc3siohVG9qbtEGh4FVgC_Oit6L5qxZrZPcKQIATfYAAMzX-9sVBWn-9qn2CQUl47rbBxV9XlnFiRq8k_0IS7KCBRLUPN2keuLSF44H6dQrio72g50zo5eZNl--YcHQfTIxMKIFmzSsgW7qcUVOv0Ewx6OUYUyp0utBnpklos04OEc8IGYZGuMayo70O9sOjAdr8AYwfB-MWkPi3b6jAPyPiqdcqg-dZeNxRsvqvBwv0gNyh0KHRfk_Qkq2ierwyC7Xf5j4D3y2Qc9eat1SrBpE3yOIev-XT1wpR4nmIeC5RCTJ-fuQErRk9aZXVSUbAD9hO1ydwcAjQUyeeTrbs5ZdZUr9TujAo9ldaWbnrh1WmR9dyzTHL4ZGLGBzyb3LjoojueYzINVvgya9AXhcxdN8zum3yYAxVwE7J3PCtNYXnKBaje-AmCKdj-8qECX_-MX5OUIFv5l0H1YpXRGqYy8bzb75KznV7yX4PfVp1yMxrSZJvE3nWmd1pXZq5d64ACcdmPMdhpDp0jrpZ8j-Ovms8OmO-g-wcTObDU5rlY0zsHavJ1sYSMAIjz5otZ3vpaN7HNsIXZxYIVJVUDZqApU8M7x6imYwZercCm10VOqGCR1QluxKeyAeDMxwpS-HrE3WiFA9bqamiOnIDoC7BCJuYCjXt9t3az7Kw_k4clqGZ6sLma_0vCjAO839GYCiy0tGONJI58qN5mdSvDu5xqamV72yBNMau6cWmktzXc7AZZQ2jkDs2txDj6XnhwK8bI0-QhNd0zpHz4b1cBnmyIqKR-FmyvpqDFedDmpzdiiryt9ggfZmQxtCQf9sQnukl7HX1sYhCsR7tDnZzgOMxt_LFBDdwz6nBRYoEDib-SpAD-QfsNWxhG4xzKbH_1pZ3nL91xAyKmPFEvb0I2Mfhv4cTQXL8pDORSs_7PkssBz0QYU8DGtO2GMpdVG2TQu-p-XER5LNJVisejOvIzqPtEiMLmipmUeKPe7Hfg8Dtquke3RN1SXJmLIZ6C0MBEyYjR3beatLvyHXD-yxT6A1N3hvvEIXN8PSbvf-092Gek3QwTcrAB7g60onGG7TPbal27jvqMSvnwjSlbe_7nyOr-H3E5L82mDAuIbDrHQub00BdQv13v621K8ZZVn1aAFoaaPVomg0ZTd2m_ODJfT2EEnwEljATRtXk_J-xoInD6rMLd8nKDrzUEr6MKDnWF28omFdze9o-jfMIFJd6-alo-BTTUjyo-6CXLy-ZNLAria9YKaUjDXOlOAGzluDvjjV3uLk_rEMlNp_wdY_FaemEjnZ6b5wGjEcrBt_v7zMh4VB2_XPks52BOgkXfEoK5F69dXx0JoWygojQuiPWBrD_18WlmoH7FMDfubMhZwMEKUcjaiX4-9QbH7xJ8sI0SgXMDgkY9Dw
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
 #EXTINF:-1 tvg-id="ATVAlanya.tr@SD" tvg-logo="https://i.imgur.com/bUwarR0.png" group-title="TV - Yerel Kanallar",ATV Alanya
 https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
 #EXTINF:-1 tvg-id="BBCFirst.uk@Turkiye" tvg-logo="https://i.imgur.com/UBoBYUI.png" group-title="TV - Sinema ve Dizi Kanalları",BBC First Turkiye
@@ -124,7 +124,7 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3
 #EXTINF:-1 tvg-id="MinikaGo.tr@SD" tvg-logo="https://i.imgur.com/qIoipDq.png" group-title="TV - Çocuk Kanalları",Minika Go
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
 #EXTINF:-1 tvg-id="NOW.tr@SD" tvg-logo="https://i.imgur.com/5EYjWK7.png" group-title="TV - Ulusal Kanallar",NOW
-https://nowtv-live-ad.ercdn.net/nowtv/playlist.m3u8?st=YA2kubXUBXG5LuR9r3FFbA&e=1796417963
+https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
 #EXTINF:-1 tvg-id="NTV.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/NTV_%28Turkey%29_logo.svg/960px-NTV_%28Turkey%29_logo.svg.png" group-title="TV - Haber Kanalları",NTV Turkiye
 https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
 #EXTINF:-1 tvg-id="Number1Ask.tr@SD" tvg-logo="https://i.imgur.com/slwbux7.png" group-title="TV - Müzik Kanalları",Number 1 Ask
@@ -173,8 +173,6 @@ https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/playlist.m3u8
 https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
 #EXTINF:-1 tvg-id="TempoTV.tr@SD" tvg-logo="https://i.imgur.com/tZpx32y.png" group-title="TV - Müzik Kanalları",Tempo TV
 https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist.m3u8
-#EXTINF:-1 tvg-id="TGRTHaber.tr@SD" tvg-logo="https://i.imgur.com/PrxwKDw.png" group-title="TV - Haber Kanalları",TGRT Haber
-https://canli.tgrthaber.com/tgrt.m3u8
 #EXTINF:-1 tvg-id="Tivi6.tr@SD" tvg-logo="https://i.imgur.com/Mbi0jbz.png" group-title="TV - Ulusal Kanallar",Tivi 6
 https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
 #EXTINF:-1 tvg-id="TJKTV.tr@SD" tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="TV - Spor Kanalları",TJK TV
@@ -307,7 +305,7 @@ http://176.65.153.40:6002/play/a013/index.m3u8
 http://dygvideo.dygdigital.com/live/hls/dmaxdai?m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/c/c2/TV8_Int_logosu.jpg" group-title="TV - Ulusal Kanallar",Tv8 İnt
 https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788
-#EXTINF:-1 tvg-logo="https://i.imgur.com/rsoSLih.png" group-title="TV - Ulusal Kanal",TV 2
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rsoSLih.png" group-title="TV - Ulusal Kanallar",TV 2
 https://demiroren.daioncdn.net/teve2/teve2_720p.m3u8?&sid=8z2bolti7szp&app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd&ce=3
 #EXTINF:-1 tvg-logo="https://i.imgur.com/EwSg612.png" group-title="TV - Haber Kanalları",Ulusal Kanal
 https://internettv.guventechnology.com/hls/ulusaltv/index.m3u8
@@ -19005,3 +19003,5 @@ https://ha.vixolity.com/vs/tt1951264/
 https://ha.vixolity.com/vs/tt1951265/
 #EXTINF:0 tvg-country="TR/Yabancı Dil" tvg-language="TR/EN" type="video" tvg-logo="https://tr.web.img3.acsta.net/pictures/15/10/23/15/48/155491.jpg" group-title="Film - Bilim Kurgu",Açlık Oyunları Alaycı Kuş Bölüm 2 2015
 https://ha.vixolity.com/vs/tt1951266/
+
+
