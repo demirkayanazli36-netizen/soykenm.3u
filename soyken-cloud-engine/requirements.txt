@@ -1,0 +1,5 @@
+# SOYKEN AUTO REFRESH 2.0 — Python 3.12 Cloud Engine Bağımlılıkları
+# Ücretli veya harici API bağımlılığı yoktur.
+httpx>=0.27.0,<1.0.0
+playwright>=1.48.0,<2.0.0
+pytest>=8.3.0,<9.0.0

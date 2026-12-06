@@ -1,0 +1,28 @@
+#EXTM3U x-tvg-url="https://example.org/epg/guide.xml"
+# SOYKEN AUTO REFRESH 2.0 — Yerel Test M3U Örneği (Gerçek yayın kaynağı içermez)
+
+#SOYKEN-ID:open-test-s01e01
+#EXTINF:-1 tvg-id="open-test-s01e01" tvg-name="Açık Test Dizisi S01E01" tvg-logo="https://example.org/logos/test-s01.png" group-title="Açık Test Dizileri",Açık Test Dizisi S01E01
+#EXTVLCOPT:http-user-agent=SoykenPlayer/2.0
+#KODIPROP:inputstream=inputstream.adaptive
+https://example.org/legacy/open-test-s01e01.m3u8
+
+#SOYKEN-ID:open-test-s01e02
+#EXTINF:-1 tvg-id="open-test-s01e02" tvg-name="Açık Test Dizisi S01E02" tvg-logo="https://example.org/logos/test-s01.png" group-title="Açık Test Dizileri",Açık Test Dizisi S01E02
+#EXTGRP:Açık Test Dizileri
+https://example.org/legacy/open-test-s01e02.m3u8
+
+#SOYKEN-ID:open-test-s02e01
+#EXTINF:-1 tvg-id="open-test-s02e01" tvg-name="Açık Test Dizisi S02E01" tvg-logo="https://example.org/logos/test-s02.png" group-title="Açık Test Dizileri",Açık Test Dizisi S02E01
+https://example.org/legacy/open-test-s02e01.m3u8
+
+#SOYKEN-ID:unpermitted-s01e03
+#EXTINF:-1 tvg-id="unpermitted-s01e03" tvg-name="İzinsiz Örnek Kaynak S01E03" tvg-logo="https://example.org/logos/unpermitted.png" group-title="Örnek Kaynaklar",İzinsiz Örnek Kaynak S01E03
+https://example.org/legacy/unpermitted-s01e03.m3u8
+
+#EXTINF:-1 tvg-id="cukur-s01e05" tvg-name="Çukur 1. Sezon 5. Bölüm" tvg-logo="https://example.org/logos/cukur.png" group-title="Türk Dizileri",Çukur 1. Sezon 5. Bölüm [1080p]
+#EXTVLCOPT:http-referrer=https://example.org/watch/cukur
+https://example.org/legacy/cukur-s01e05.m3u8
+
+#EXTINF:-1 tvg-id="kizil-goncalar-s02e14" tvg-name="Kızıl Goncalar 2. Sezon 14. Bölüm" tvg-logo="https://example.org/logos/kizil.png" group-title="Türk Dizileri",Kızıl Goncalar 2. Sezon 14. Bölüm
+https://example.org/legacy/kizil-goncalar-s02e14.m3u8
