@@ -313,7 +313,7 @@ https://ensonhaber-live.ercdn.net/tv100/tv100.m3u8
 https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0gq9xOm.png" group-title="TV - Ulusal Kanallar",Kanal 7
 https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
-#EXTINF:-1 tvg-logo="https://digiturkpaketler.com/img/kanallar/bein-sports-max-1-hd.png" group-title="TV - Spor Kanalları",BeIN SPORTS MAX 1
+#EXTINF:-1 tvg-logo="https://picon-13398.kxcdn.com/beinmax1.jpg" group-title="TV - Spor Kanalları",BeIN SPORTS MAX 1
 https://css.d6e1ess9e06542.help//bm1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://digiturkpaketler.com/img/kanallar/bein-sports-max-2-hd.png" group-title="TV - Spor Kanalları",BeIN SPORTS MAX 2
 https://css.d6e1ess9e06542.help//bm2/tracks-v1a1/mono.m3u8
