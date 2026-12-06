@@ -1,0 +1,59 @@
+name: SOYKEN AUTO REFRESH 2.1 - PILOT
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '30 */3 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: soyken-auto-refresh-pilot
+  cancel-in-progress: false
+
+jobs:
+  pilot-refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install -r soyken-cloud-engine/requirements.txt
+
+      - name: Run tests
+        working-directory: soyken-cloud-engine
+        run: python -m pytest tests/ -q
+
+      - name: Apply pilot refresh
+        run: |
+          python soyken-cloud-engine/auto_refresh.py \
+            --playlist soyken-cloud-engine/pilot/pilot.m3u \
+            --sources soyken-cloud-engine/pilot/sources.json \
+            --apply \
+            --base-dir "$GITHUB_WORKSPACE" \
+            --backup-dir "$GITHUB_WORKSPACE/pilot-artifacts/backups" \
+            --report-dir "$GITHUB_WORKSPACE/pilot-artifacts/reports"
+
+      - name: Verify protected files
+        run: |
+          git diff --exit-code HEAD -- . \
+            ':!soyken-cloud-engine/pilot/pilot.m3u'
+
+      - name: Upload pilot results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: soyken-pilot-results
+          path: |
+            pilot-artifacts/
+            soyken-cloud-engine/pilot/pilot.m3u
+          retention-days: 14

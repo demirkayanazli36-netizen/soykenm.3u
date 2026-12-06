@@ -1,0 +1,30 @@
+{
+  "schema_version": "2.0",
+  "description": "SOYKEN AUTO REFRESH 2.0 \u2014 Yaln\u0131zca a\u00e7\u0131k test ak\u0131\u015flar\u0131 ve yeniden da\u011f\u0131t\u0131m izni tan\u0131ml\u0131 \u00f6rnek kaynak yap\u0131land\u0131rmas\u0131.",
+  "notes": [
+    "Bu dosyada hi\u00e7bir ger\u00e7ek/\u00f6zel yay\u0131n kayna\u011f\u0131 bulunmaz.",
+    "publishing_allowed=false olan kaynaklar hi\u00e7bir ko\u015fulda M3U dosyas\u0131ndaki URL'yi g\u00fcncelleyemez.",
+    "\u0130lk s\u00fcr\u00fcm yaln\u0131zca --dry-run ve GitHub Actions contents: read modunda \u00e7al\u0131\u015ft\u0131r\u0131l\u0131r."
+  ],
+  "sources": [
+    {
+      "source_id": "big-buck-bunny",
+      "display_title": "Big Buck Bunny",
+      "series_name": "Big Buck Bunny",
+      "season": null,
+      "episode": null,
+      "channel_id": "big-buck-bunny",
+      "resolution_mode": "direct_m3u8",
+      "target_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+      "referer_url": null,
+      "allowed_domains": [
+        "test-streams.mux.dev"
+      ],
+      "publishing_allowed": true,
+      "only_combined_streams": true,
+      "verify_playability": true,
+      "enabled": true,
+      "license_note": "Mux a\u00e7\u0131k kaynakl\u0131 Big Buck Bunny HLS test ak\u0131\u015f\u0131"
+    }
+  ]
+}
