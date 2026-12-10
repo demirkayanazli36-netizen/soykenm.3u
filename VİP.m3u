@@ -190,7 +190,7 @@ https://tv-trthaber.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTKurdi.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/TRT_Kurd%C3%AE_logo.svg/960px-TRT_Kurd%C3%AE_logo.svg.png" group-title="TV - Ulusal Kanallar",TRT Kurdi
 https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-logo="https://files.sikayetvar.com/lg/cmp/14/147911.png?1652353720" group-title="TV - Spor Kanalları",TRT Spor
-https://css.d6e1ess9e06542.help//trtspor/tracks-v1a1/mono.m3u8
+https://ds.s6e1tss9e06100.help//trtspor/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TRTSporYildiz.tr@SD" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/ebqgat1642602905.png" group-title="TV - Spor Kanalları",TRT Spor Yıldız
 https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
 #EXTINF:-1 tvg-id="TRTTurk.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/TRT_T%C3%BCrk_logo.svg/960px-TRT_T%C3%BCrk_logo.svg.png" group-title="TV - Ulusal Kanallar",TRT Turk
@@ -210,19 +210,19 @@ https://live.yoltv.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ZarokTV.tr@SD" tvg-logo="https://i.imgur.com/o0eevnb.png" group-title="TV - Çocuk Kanalları",Zarok TV
 https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://logowik.com/content/uploads/images/bein-sports-png2285.logowik.com.webp" group-title="TV - Spor Kanalları",BeIN SPORTS 1
-https://css.d6e1ess9e06542.help//beyin1/tracks-v1a1/mono.m3u8
+https://ds.s6e1tss9e06100.help//beyin1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_425_305" group-title="TV - Spor Kanalları",BeIN SPORTS 2
-https://css.d6e1ess9e06542.help//b2/tracks-v1a1/mono.m3u8
+https://ds.s6e1tss9e06100.help//b2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_425_305" group-title="TV - Spor Kanalları",BeIN SPORTS 3
-https://css.d6e1ess9e06542.help//b3/tracks-v1a1/mono.m3u8
+https://ds.s6e1tss9e06100.help//b3/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch644_425_305" group-title="TV - Spor Kanalları",BeIN SPORTS 4
-https://css.d6e1ess9e06542.help//b4/tracks-v1a1/mono.m3u8
+https://ds.s6e1tss9e06100.help//b4/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch645_425_305" group-title="TV - Spor Kanalları",BeIN SPORTS 5
-https://css.d6e1ess9e06542.help//b5/tracks-v1a1/mono.m3u8
+https://ds.s6e1tss9e06100.help//b5/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://saran.com.tr/wp-content/uploads/logo-s-sport-2-1.png" group-title="TV - Spor Kanalları",SS 2 Spor
-https://css.d6e1ess9e06542.help//ss2/tracks-v1a1/mono.m3u8
+https://ds.s6e1tss9e06100.help//ss2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwj9yxBRDcKcAKTwMtCqpMpmKiFiPe3yImje813JJRWw&s=10" group-title="TV - Spor Kanalları",SS Spor
-https://css.d6e1ess9e06542.help//ss/tracks-v1a1/mono.m3u8
+https://ds.s6e1tss9e06100.help//ss/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://image.hurimg.com/i/hurriyet/90/750x422/56d548e7c03c0e6678e91cf6.jpg" group-title="TV - Haber Kanalları",Bengü Türk TV
 https://tv.ensonhaber.com/benguturk/benguturk.m3u8
 #EXTINF:-1 tvg-logo="https://worldturk.com.tr/wp-content/uploads/2025/01/wt-yeni-logov3.png" group-title="TV - Yerel Kanallar",World Türk TV
@@ -285,8 +285,6 @@ https://tv.cdn.xsg.ge/gpb-1tv/index.m3u8
 https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/fdZpGDj.png" group-title="TV - Ulusal Kanallar",Show Türk
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/05/Xazar_TV_Logo.png" group-title="TV - Yabancı Kanallar",Xezer Tv
-https://xezer.tvstream.az/hls/stream/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/GjHnq0c.png" group-title="TV - Haber Kanalları",A Para
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/JgUzRH8.png" group-title="TV - Müzik Kanalları",TRT Müzik
@@ -294,9 +292,7 @@ https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/wdWR7Qk.png" group-title="TV - Haber Kanalları",Ülke Tv
 https://livetv.radyotvonline.net/kanal7live/ulketv/playlist.m3u8
 #EXTINF:-1 tvg-id="KralPopTV.tr" tvg-name="Kral Pop TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_xGyUEhqIbd-cmS-gcx6AKjhGLOY7lNGfOHfAgRaLNEVYR-BF6tNKrzKO&s=10" group-title="TV - Müzik Kanalları",Kral Pop TV
-https://list.iptvcat.net/my_list/s/44ab202f7d49fd042c8f5788394f5d17.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/VwWTnf0.png" group-title="TV - Belgesel Kanalları",TGRT Belgesel
-https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe462afc6a0e.smil/playlist.m3u8
+https://dygvideo.dygdigital.com/live/hls/kralpop
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="TV - Çocuk Kanalları",Cartoon Network
 http://176.65.153.40:6002/play/a013/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" group-title="TV - Belgesel Kanalları",D Max
@@ -314,9 +310,9 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c05
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0gq9xOm.png" group-title="TV - Ulusal Kanallar",Kanal 7
 https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/BeIN_Sports_MAX.png" group-title="TV - Spor Kanalları",BeIN SPORTS MAX 1
-https://css.d6e1ess9e06542.help//bm1/tracks-v1a1/mono.m3u8
+https://ds.s6e1tss9e06100.help//bm1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://digiturkpaketler.com/img/kanallar/bein-sports-max-2-hd.png" group-title="TV - Spor Kanalları",BeIN SPORTS MAX 2
-https://css.d6e1ess9e06542.help//bm2/tracks-v1a1/mono.m3u8
+https://ds.s6e1tss9e06100.help//bm2/tracks-v1a1/mono.m3u8
 #EXTINF:0 tvg-country="TR/Yabancı Dil" tvg-language="TR/EN" type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BNDhlOWQ2YjYtNTVkZC00NDE2LTgyODUtMGJlM2FiYWE5OTk3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="Film - Animasyon",Tad and the Magic Lamp
 https://ha.vixolity.com/vs/tt36164852/
 #EXTINF:0 tvg-country="TR/Yabancı Dil" tvg-language="TR/EN" type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BYzBjMDg4YjctYzg3ZS00ZDFmLWI1YjctM2RkZGVjZWEyYWQ0XkEyXkFqcGc@._V1_.jpg" group-title="Film - Animasyon",Minions & Monsters
