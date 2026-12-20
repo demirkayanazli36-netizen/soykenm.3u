@@ -150,29 +150,29 @@ http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="HTSporTV.tr@SD" tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png" group-title="TV - Spor Kanalları",HTSpor TV
 https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
 #EXTINF:-1 tvg-logo="https://files.sikayetvar.com/lg/cmp/14/147911.png?1652353720" group-title="TV - Spor Kanalları",TRT Spor
-https://ds.s6e1tss9e06100.help//trtspor/tracks-v1a1/mono.m3u8
+https://ds.sms23tsg2e06105.help//trtspor/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TRTSporYildiz.tr@SD" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/ebqgat1642602905.png" group-title="TV - Spor Kanalları",TRT Spor Yıldız
 https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
 #EXTINF:-1 tvg-logo="https://logowik.com/content/uploads/images/bein-sports-png2285.logowik.com.webp" group-title="TV - Spor Kanalları",BeIN SPORTS 1
-https://ds.s6e1tss9e06100.help//beyin1/tracks-v1a1/mono.m3u8
+https://ds.sms23tsg2e06105.help//beyins1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_425_305" group-title="TV - Spor Kanalları",BeIN SPORTS 2
-https://ds.s6e1tss9e06100.help//b2/tracks-v1a1/mono.m3u8
+https://ds.sms23tsg2e06105.help//b2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_425_305" group-title="TV - Spor Kanalları",BeIN SPORTS 3
-https://ds.s6e1tss9e06100.help//b3/tracks-v1a1/mono.m3u8
+https://ds.sms23tsg2e06105.help//b3/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch644_425_305" group-title="TV - Spor Kanalları",BeIN SPORTS 4
-https://ds.s6e1tss9e06100.help//b4/tracks-v1a1/mono.m3u8
+https://ds.sms23tsg2e06105.help//b4/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch645_425_305" group-title="TV - Spor Kanalları",BeIN SPORTS 5
-https://ds.s6e1tss9e06100.help//b5/tracks-v1a1/mono.m3u8
+https://ds.sms23tsg2e06105.help//b5/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://saran.com.tr/wp-content/uploads/logo-s-sport-2-1.png" group-title="TV - Spor Kanalları",SS 2 Spor
-https://ds.s6e1tss9e06100.help//ss2/tracks-v1a1/mono.m3u8
+https://ds.sms23tsg2e06105.help//ss2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwj9yxBRDcKcAKTwMtCqpMpmKiFiPe3yImje813JJRWw&s=10" group-title="TV - Spor Kanalları",SS Spor
-https://ds.s6e1tss9e06100.help//ss/tracks-v1a1/mono.m3u8
+https://ds.sms23tsg2e06105.help//ss/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWRDxdnij6PYi9TMQsnLKlyyXA1TpfZlkAd802EBf3cw&s=10" group-title="TV - Spor Kanalları",Tay TV
 https://duhnet.hipodrom.com/S2/HLS_LIVE/mislitaynp/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/BeIN_Sports_MAX.png" group-title="TV - Spor Kanalları",BeIN SPORTS MAX 1
-https://ds.s6e1tss9e06100.help//bm1/tracks-v1a1/mono.m3u8
+https://ds.sms23tsg2e06105.help//bm1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://digiturkpaketler.com/img/kanallar/bein-sports-max-2-hd.png" group-title="TV - Spor Kanalları",BeIN SPORTS MAX 2
-https://ds.s6e1tss9e06100.help//bm2/tracks-v1a1/mono.m3u8
+https://ds.sms23tsg2e06105.help//bm2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="AksuTV.tr@SD" tvg-logo="https://i.imgur.com/mgDCKiy.png" group-title="TV - Yerel Kanallar",Aksu TV
 https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
 #EXTINF:-1 tvg-id="AnadoluNetTV.tr@SD" tvg-logo="https://www.anadolunettv.com/d/r/logo.png" group-title="TV - Yerel Kanallar",Anadolu Net TV
