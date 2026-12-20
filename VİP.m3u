@@ -2,7 +2,7 @@
 #EXTINF:-1 tvg-id="4UTV.tr@SD" tvg-logo="https://i.imgur.com/PexhKwp.png" group-title="TV - Yabancı Kanallar",4U TV
 https://hls.4utv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="24TV.tr@SD" tvg-logo="https://i.imgur.com/8FO41es.png" group-title="TV - Haber Kanalları",TV 24
-https://tv.ensonhaber.com/tv24/tv24.m3u8
+https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
 #EXTINF:-1 tvg-id="A2TV.tr@SD" tvg-logo="https://iatv.tmgrup.com.tr/site/v2/a2tv/i/a2tv-logo.png" group-title="TV - Ulusal Kanallar",A2TV
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
 #EXTINF:-1 tvg-id="AHaber.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png" group-title="TV - Haber Kanalları",A Haber
@@ -256,7 +256,7 @@ https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWRDxdnij6PYi9TMQsnLKlyyXA1TpfZlkAd802EBf3cw&s=10" group-title="TV - Spor Kanalları",Tay TV
 https://duhnet.hipodrom.com/S2/HLS_LIVE/mislitaynp/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imagecdn.turkmenelitv.com/news/logo-long.png" group-title="TV - Yabancı Kanallar",Turkmeneli
-https://turkmeneli-live.b-cdn.net/hls/main2/playlist.m3u8
+https://stream-135962.castr.net/5ff366a512987e2c0a3dabfe/live_c0fe2ca0d9bf11f18685530ed38e3843/index.m3u8
 #EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/logo_103.png?v=15" group-title="TV - Yerel Kanallar",Mk Türk TV
 https://live.euromediacenter.com/mkturk/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTM6vvvDL6ASYyhh-cwy9BHGx0OEyiVazyBJoGyMrZoMCcVwQ2Ag5SQ5OA&s=10" group-title="TV - Ulusal Kanallar",Kanal Avrupa
